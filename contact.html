@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact Me - Personal Portfolio</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style2.css" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="intro.html">My Intro</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="contact.html">Contact Me</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Main Content -->
+      <div class="main">
+        <!-- Hamburger Menu -->
+        <div class="hanburger">
+          <i class="ham fa-solid fa-bars"></i>
+
+          <i class="cross fa-solid fa-xmark"></i>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contactform">
+          <form>
+            <h1>Contact Me for Work / General Enquiries</h1>
+
+            <!-- Name -->
+            <div class="mb-3">
+              <label for="clientName" class="from-label"> Name </label>
+
+              <input
+                type="text"
+                class="from-control"
+                id="clientName"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label for="clientEmail" class="from-label">
+                Email Address
+              </label>
+
+              <input
+                type="email"
+                class="from-control"
+                id="clientEmail"
+                placeholder="Enter your email"
+                required
+              />
+
+              <div id="emailHelp" class="from-text">
+                We'll never share your email and phone with anyone else.
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="mb-3">
+              <label for="clientPhone" class="from-label"> Phone </label>
+
+              <input
+                type="tel"
+                class="from-control"
+                id="clientPhone"
+                placeholder="Enter your phone number"
+              />
+            </div>
+
+            <!-- Enquiry -->
+            <div class="mb-3">
+              <label for="clientEnquiry" class="from-label"> Enquiry </label>
+
+              <textarea
+                class="from-control"
+                id="clientEnquiry"
+                rows="4"
+                placeholder="Write your message here"
+                required
+              ></textarea>
+            </div>
+
+            <!-- Checkbox -->
+            <div class="mb-3" id="from-check">
+              <input type="checkbox" class="from-check-input" id="isclient" />
+
+              <label class="from-check-label" for="isclient">
+                I want you to work on a project with me.
+              </label>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-sm">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
